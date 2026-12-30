@@ -1,43 +1,39 @@
 <div align="center">
 
-# Hi, I'm Mohammad Muhsinul 👋
+# Welcome to My GitHub Space! 👋
 
-**CIS Student @ Daffodil International University (DIU) · Aspiring Cyber Security & AI Professional · Research Enthusiast**
+**Hello, fellow tech explorers! I'm Mohammad Muhsinul — a CIS Student, Aspiring Cyber Security & AI Professional, and Research Enthusiast.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhsinul002)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhsinul002@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/muuuuui_n)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhsinulmuin)
 
 </div>
 
 ---
 
-## About Me
+## 🧑‍💻 About Me
 
-- 🎓 Studying **Computing and Information Systems (CIS)** at **Daffodil International University (DIU)**, Dhaka, Bangladesh
-- 🔐 Aspiring **Cyber Security & AI Professional** with strong interest in **security-focused systems**, **fraud & anomaly intelligence**, and **Natural Language Processing (NLP)**
-- 🧠 Building core foundations in **C**, **Python**, **Data Structures**, and **Computer Vision**
-- 🤝 Hackathon builder — served as **Product Manager, Technical Documentation & Pitch Lead** for **UPAY SENTINEL AI** (*DIU CPC × upay AI Hackathon 2026*)
+- **🎓 Education:** B.Sc. in Computing and Information Systems (CIS) — Daffodil International University (DIU), Dhaka, Bangladesh
+- **🔐 Target Role:** Cyber Security & AI Professional
+- **💻 Core Languages:** C, Python, TypeScript
+- **🧠 Interests:** Cybersecurity 🔐 · AI & Natural Language Processing (NLP) 🤖 · Fraud & Anomaly Intelligence 🛡️ · Problem Solving ⚙️
+- **🤝 Hackathon Experience:** Product Manager, Technical Documentation & Pitch Lead for **UPAY SENTINEL AI** (*DIU CPC × upay AI Hackathon 2026*)
 
----
-
-## Featured Projects & Repositories
-
-| Project / Repo | Focus | Highlights |
-|---|---|---|
-| **[UPAY SENTINEL AI](https://github.com/fahad3235/upay-ai)** | FinTech Security / AI | Explainable MFS fraud & risk intelligence platform with deterministic risk scoring, TrustGraph topology, and Gemini Copilot (*DIU CPC × upay AI Hackathon 2026*) |
-| **[University-DIU-](https://github.com/muhsinulmuin/University-DIU-)** | Academic Coursework | Semester-organized DIU CIS labs & projects (`CIS115` C Programming, `CIS121` Industry 4.0, `CIS122L` Data Structures Labs 01–09, 14 & Linked List Case Study) |
-| **[Python___](https://github.com/muhsinulmuin/Python___)** | Python & CV Practice | OpenCV + MediaPipe `eye_mouse` controller, Python Fundamentals notebooks, and structured OOP/CLI modules |
-| **[C__](https://github.com/muhsinulmuin/C__)** | Problem Solving | C algorithmic practice covering Beecrowd/URI and competitive programming problems |
+**👋 Personal Journey:**  
+My tech journey started with solving algorithmic problems in C and building structured fundamentals in Python and Data Structures. Today, I'm focused on combining **Cyber Security**, **Artificial Intelligence**, and **NLP** to build safer, explainable, real-world systems — from computer-vision utilities to financial fraud intelligence platforms.
 
 ---
 
-## Tech Stack & Tools
+## 🌟 Skills & Technologies
 
-**Languages**  
+**Languages & Frameworks**  
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 
 **Data, AI & Vision**  
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -45,27 +41,75 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**Backend, Databases & Deployment**  
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+**Databases, Cloud & Tools**  
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-
-**Workflow**  
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 
+**📚 Currently Exploring:** Transformers · Hugging Face · NLTK · spaCy · PyTorch / TensorFlow · Network & Application Security
+
 ---
 
-## GitHub Activity
+## 📊 Programming Languages & Profile Views
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=muhsinulmuin&theme=default&hide_border=true&include_all_commits=false&count_private=false)
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=muhsinulmuin&theme=default&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=muhsinulmuin&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=muhsinulmuin&theme=default&hide_border=true)
+![Visitor Count](https://komarev.com/ghpvc/?username=muhsinulmuin&style=flat-square&color=blue)
 
 </div>
+
+---
+
+## 🚀 Featured Projects & Repositories
+
+### 1. 🛡️ [UPAY SENTINEL AI](https://github.com/fahad3235/upay-ai)
+> **TrustGraph Financial Intelligence Platform** — *DIU CPC × upay AI Hackathon 2026*  
+> **Role:** Product Manager, Technical Documentation & Pitch Lead
+
+An explainable financial safety and fraud-intelligence platform engineered for Mobile Financial Services (MFS) ecosystems.
+- **Deterministic Risk Engine:** Auditable multi-signal scoring (`0–100`) combining transaction velocity, behavioral DNA, and graph risk
+- **TrustGraph Topology:** Visualizes multi-hop smurfing chains, compromised agent hubs, and coordinated syndicate networks
+- **Grounded Gemini Copilot:** Translates structured evidence into analyst-ready case summaries and SAR reports
+
+![UPAY Stars](https://img.shields.io/github/stars/fahad3235/upay-ai?style=flat-square&color=blue)
+![UPAY Last Commit](https://img.shields.io/github/last-commit/fahad3235/upay-ai?style=flat-square&color=brightgreen)
+
+---
+
+### 2. 🎓 [University-DIU-](https://github.com/muhsinulmuin/University-DIU-)
+> **Daffodil International University (CIS) Coursework & Labs — Organized by Semester**
+
+Central academic repository containing semester-by-semester lab implementations, assignments, and case studies:
+- **1st Semester (Summer 2026):** `CIS115` Structured Programming in C (DIU Smart Service Simulation & Lab Basics) + `CIS121` Industry 4.0 Notebook
+- **2nd Semester (Fall 2026):** `CIS122L` Data Structure Lab (Labs `01–09` & `14`: arrays, stacks, circular queues, singly linked lists, binary vs linear search) & Linked List Case Study
+
+![DIU Repo Size](https://img.shields.io/github/repo-size/muhsinulmuin/University-DIU-?style=flat-square&color=blueviolet)
+![DIU Last Commit](https://img.shields.io/github/last-commit/muhsinulmuin/University-DIU-?style=flat-square&color=brightgreen)
+
+---
+
+### 3. 🐍 [Python___](https://github.com/muhsinulmuin/Python___)
+> **Python, Computer Vision & OOP Practice Hub**
+
+- **Mini-Projects:** `eye_mouse.py` — hands-free cursor control using OpenCV, MediaPipe Face Mesh, and PyAutoGUI
+- **Python Fundamentals:** Jupyter notebooks and exercises covering data types, control flow, and functions
+- **Ostad Coursework:** Structured CLI projects (`Modules 01–13`) covering loops, file handling, and Object-Oriented Programming
+
+![Python Repo Size](https://img.shields.io/github/repo-size/muhsinulmuin/Python___?style=flat-square&color=3776AB)
+![Python Last Commit](https://img.shields.io/github/last-commit/muhsinulmuin/Python___?style=flat-square&color=brightgreen)
+
+---
+
+### 4. ⚙️ [C__](https://github.com/muhsinulmuin/C__)
+> **C Problem Solving & Competitive Programming**
+
+- **Beecrowd / URI Solutions:** Algorithmic practice problems (`1001–1020`) in ANSI C
+- **Contest Problems:** Competitive programming implementations (`Be_Like_Hasib.c`, `The_Titan.c`, `Nusrat's_Treat.c`, etc.)
+
+![C Repo Size](https://img.shields.io/github/repo-size/muhsinulmuin/C__?style=flat-square&color=00599C)
+![C Last Commit](https://img.shields.io/github/last-commit/muhsinulmuin/C__?style=flat-square&color=brightgreen)
