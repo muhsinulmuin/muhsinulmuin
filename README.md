@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohammad Muhsinul 👋
 
-**CIS Student @ Daffodil International University (DIU) · Aspiring Data & AI Professional · Research Enthusiast**
+**CIS Student @ Daffodil International University (DIU) · Aspiring Cyber Security & AI Professional · Research Enthusiast**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhsinul002)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhsinul002@gmail.com)
@@ -15,8 +15,8 @@
 ## About Me
 
 - 🎓 Studying **Computing and Information Systems (CIS)** at **Daffodil International University (DIU)**, Dhaka, Bangladesh
-- 🔭 Currently exploring **Natural Language Processing (NLP)**, **Text Sentiment Analysis**, and applied **AI systems**
-- 🧠 Building strong foundations in **Data Structures**, **C**, **Python**, and **Computer Vision**
+- 🔐 Aspiring **Cyber Security & AI Professional** with strong interest in **security-focused systems**, **fraud & anomaly intelligence**, and **Natural Language Processing (NLP)**
+- 🧠 Building core foundations in **C**, **Python**, **Data Structures**, and **Computer Vision**
 - 🤝 Hackathon builder — served as **Product Manager, Technical Documentation & Pitch Lead** for **UPAY SENTINEL AI** (*DIU CPC × upay AI Hackathon 2026*)
 
 ---
@@ -25,7 +25,7 @@
 
 | Project / Repo | Focus | Highlights |
 |---|---|---|
-| **[UPAY SENTINEL AI](https://github.com/fahad3235/upay-ai)** | FinTech / AI Safety | Explainable MFS fraud intelligence platform with deterministic risk scoring, TrustGraph topology, and Gemini Copilot (*DIU CPC × upay AI Hackathon 2026*) |
+| **[UPAY SENTINEL AI](https://github.com/fahad3235/upay-ai)** | FinTech Security / AI | Explainable MFS fraud & risk intelligence platform with deterministic risk scoring, TrustGraph topology, and Gemini Copilot (*DIU CPC × upay AI Hackathon 2026*) |
 | **[University-DIU-](https://github.com/muhsinulmuin/University-DIU-)** | Academic Coursework | Semester-organized DIU CIS labs & projects (`CIS115` C Programming, `CIS121` Industry 4.0, `CIS122L` Data Structures Labs 01–09, 14 & Linked List Case Study) |
 | **[Python___](https://github.com/muhsinulmuin/Python___)** | Python & CV Practice | OpenCV + MediaPipe `eye_mouse` controller, Python Fundamentals notebooks, and structured OOP/CLI modules |
 | **[C__](https://github.com/muhsinulmuin/C__)** | Problem Solving | C algorithmic practice covering Beecrowd/URI and competitive programming problems |
