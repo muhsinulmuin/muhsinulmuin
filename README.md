@@ -18,11 +18,13 @@
 - **🎓 Education:** B.Sc. in Computing and Information Systems (CIS) — Daffodil International University (DIU), Dhaka, Bangladesh
 - **🔐 Target Role:** Cyber Security & AI Professional
 - **💻 Core Languages:** C, Python, TypeScript
-- **🧠 Interests:** Cybersecurity 🔐 · AI & Natural Language Processing (NLP) 🤖 · Fraud & Anomaly Intelligence 🛡️ · Problem Solving ⚙️
-- **🤝 Hackathon Experience:** Product Manager, Technical Documentation & Pitch Lead for **UPAY SENTINEL AI** (*DIU CPC × upay AI Hackathon 2026*)
+- **🧠 Interests:** Cybersecurity 🔐 · AI & Natural Language Processing (NLP) 🤖 · Fraud & Risk Intelligence 🛡️ · Industrial AI Systems 🏭
+- **🤝 Hackathon & Builder Experience:**
+  - **Green Factory Brain AI** (*CloudCamp 2026 / AI Dev Fest — Score 212/215 "Master"*): **Full-Stack Developer & Technical Documentation** (Team Probaho)
+  - **UPAY SENTINEL AI** (*DIU CPC × upay AI Hackathon 2026*): **Product Manager, Technical Documentation & Pitch Lead**
 
 **👋 Personal Journey:**  
-My tech journey started with solving algorithmic problems in C and building structured fundamentals in Python and Data Structures. Today, I'm focused on combining **Cyber Security**, **Artificial Intelligence**, and **NLP** to build safer, explainable, real-world systems — from computer-vision utilities to financial fraud intelligence platforms.
+My tech journey started with solving algorithmic problems in C and building structured fundamentals in Python and Data Structures. Today, I'm focused on combining **Cyber Security**, **Artificial Intelligence**, and **NLP** to build safer, explainable, real-world systems — from industrial energy digital twins to financial fraud intelligence platforms.
 
 ---
 
@@ -67,7 +69,21 @@ My tech journey started with solving algorithmic problems in C and building stru
 
 ## 🚀 Featured Projects & Repositories
 
-### 1. 🛡️ [UPAY SENTINEL AI](https://github.com/fahad3235/upay-ai)
+### 1. 🏭 [Green Factory Brain AI](https://github.com/fahad3235/green-factory-ai)
+> **Autonomous Industrial Energy Intelligence, CarbonIQ MRV & 3D EPMS Digital Twin Platform** — *International AI Builders Congress 2026 (CloudCamp Bangladesh) · Submission Score: 212/215 ("Master")*  
+> **Role:** Full-Stack Developer & Technical Documentation (Team Probaho)
+
+Industrial energy intelligence for RMG factories built with **FastAPI + Python 3.12** and **Node.js + TypeScript**, featuring a **Live Demo** at [fahad3235.github.io/green-factory-ai](https://fahad3235.github.io/green-factory-ai/):
+- **3D Digital Twin & Telemetry:** Real-time dashboard and 3D factory floor twin across 18 simulated machines and sub-meters
+- **Deterministic Energy & Carbon Engine:** Auditable Python/TypeScript/JS parity engine converting kWh into bills and Scope 1 + 2 CO₂e emissions
+- **Human-Gated AI Copilot:** Autonomous waste detection and CarbonIQ MRV credit forecasting with a mandatory Manager Confirmation Gate
+
+![Green Factory Stars](https://img.shields.io/github/stars/fahad3235/green-factory-ai?style=flat-square&color=blue)
+![Green Factory Last Commit](https://img.shields.io/github/last-commit/fahad3235/green-factory-ai?style=flat-square&color=brightgreen)
+
+---
+
+### 2. 🛡️ [UPAY SENTINEL AI](https://github.com/fahad3235/upay-ai)
 > **TrustGraph Financial Intelligence Platform** — *DIU CPC × upay AI Hackathon 2026*  
 > **Role:** Product Manager, Technical Documentation & Pitch Lead
 
@@ -81,7 +97,7 @@ An explainable financial safety and fraud-intelligence platform engineered for M
 
 ---
 
-### 2. 🎓 [University-DIU-](https://github.com/muhsinulmuin/University-DIU-)
+### 3. 🎓 [University-DIU-](https://github.com/muhsinulmuin/University-DIU-)
 > **Daffodil International University (CIS) Coursework & Labs — Organized by Semester**
 
 Central academic repository containing semester-by-semester lab implementations, assignments, and case studies:
@@ -93,7 +109,7 @@ Central academic repository containing semester-by-semester lab implementations,
 
 ---
 
-### 3. 🐍 [Python___](https://github.com/muhsinulmuin/Python___)
+### 4. 🐍 [Python___](https://github.com/muhsinulmuin/Python___)
 > **Python, Computer Vision & OOP Practice Hub**
 
 - **Mini-Projects:** `eye_mouse.py` — hands-free cursor control using OpenCV, MediaPipe Face Mesh, and PyAutoGUI
@@ -105,7 +121,7 @@ Central academic repository containing semester-by-semester lab implementations,
 
 ---
 
-### 4. ⚙️ [C__](https://github.com/muhsinulmuin/C__)
+### 5. ⚙️ [C__](https://github.com/muhsinulmuin/C__)
 > **C Problem Solving & Competitive Programming**
 
 - **Beecrowd / URI Solutions:** Algorithmic practice problems (`1001–1020`) in ANSI C
